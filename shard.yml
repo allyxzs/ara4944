@@ -1,0 +1,10 @@
+name: ara4944
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Glass & Crystal Curator — glass & crystal curator with annotated selection, criteria, personal rankings and local recommendations (ARA 4944, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4944:
+    main: src/main.cr
